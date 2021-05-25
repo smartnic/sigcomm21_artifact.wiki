@@ -45,12 +45,14 @@ The four probabilities are set by `p_inst_operand`, `p_inst` and `p_inst_as_nop`
 --p_inst_operand arg:          : probability of modifying a random operand in a random instruction for a new proposal
 --p_inst arg                   : probability of modifying a random instruction (both opcode and operands) for a new proposal
 --p_inst_as_nop arg            : probability of modifying a random instruction as NOP for a new proposal
---port arg                     : port number the z3 server and client communicate on
+
 
 validator related arguments
---disable_prog_eq_cache: disable the usage of prog_eq_cache
---enable_prog_uneq_cache: enable the usage of prog_uneq_cache
---is_win: enable window program equivalence check
+--disable_prog_eq_cache        : disable the usage of prog_eq_cache
+--enable_prog_uneq_cache       : enable the usage of prog_uneq_cache
+--is_win                       : enable window program equivalence check
+--enable_z3server              : enable z3 server for solving z3 requests
+--port arg                     : port number the z3 server and client communicate on
 
 --logger_level                 : least logger level that allows to print: 0(ERROR), 1(DEBUG)
 ```
